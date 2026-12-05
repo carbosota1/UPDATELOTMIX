@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-05T10:36:26.092114-04:00",
-  "event_key": "2026-12-05|TEST|NO-UPDATE",
+  "generated_at": "2026-12-05T12:19:18.434979-04:00",
+  "event_key": "2026-12-05|La Primera|Quiniela La Primera",
   "target": {
-    "time_rd": "2026-12-05 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera"
+    "time_rd": "2026-12-05 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte"
   },
   "best_play": {
-    "time_rd": "2026-12-05 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera",
+    "time_rd": "2026-12-05 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte",
     "top12": [
-      "64",
-      "44",
-      "80",
-      "24",
-      "56",
-      "83",
-      "19",
-      "14",
-      "22",
+      "67",
+      "18",
+      "63",
+      "07",
+      "60",
       "65",
-      "16",
-      "52"
+      "99",
+      "46",
+      "35",
+      "38",
+      "30",
+      "29"
     ],
     "topq": [
-      "64",
-      "44",
-      "80"
+      "67",
+      "18",
+      "63"
     ],
     "pales": [
-      "44-64",
-      "64-80",
-      "24-64"
+      "18-67",
+      "63-67",
+      "07-67"
     ],
-    "fingerprint": "07c4ead2537067f1",
+    "fingerprint": "3b8a096c4cb6a785",
     "ok_alert": false,
-    "best_signal": 0.010565326042545177,
-    "best_a11": 4,
+    "best_signal": 0.005679978819935866,
+    "best_a11": 0,
     "debug": {
-      "best_signal_hist": 0.010565326042545177,
-      "best_a11_hist": 4,
+      "best_signal_hist": 0.005679978819935866,
+      "best_a11_hist": 0,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 3,
-      "source_pairs_today": 1,
-      "source_rows_hist_used": 85
+      "today_observed_nums": 6,
+      "source_pairs_today": 2,
+      "source_rows_hist_used": 441
     }
   }
 }
