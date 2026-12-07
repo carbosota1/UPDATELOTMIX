@@ -1,55 +1,106 @@
 {
-  "generated_at": "2026-12-07T18:22:51.581649-04:00",
-  "event_key": "2026-12-07|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-07T19:21:00.442403-04:00",
+  "event_key": "2026-12-07|La Primera|Quiniela La Primera Noche",
   "items": [
     {
-      "generated_at": "2026-12-07T18:22:50.769453-04:00",
-      "event_key": "2026-12-07|La Suerte|Quiniela La Suerte 6PM",
+      "generated_at": "2026-12-07T19:20:23.018580-04:00",
+      "event_key": "2026-12-07|La Primera|Quiniela La Primera Noche",
       "target": {
-        "time_rd": "2026-12-07 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche"
+        "time_rd": "2026-12-07 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-07 19:00",
-        "lottery": "La Primera",
-        "draw": "Quiniela La Primera Noche",
+        "time_rd": "2026-12-07 21:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 9PM",
         "top12": [
-          "91",
-          "61",
-          "28",
-          "26",
-          "25",
-          "41",
-          "43",
-          "52",
           "94",
+          "85",
+          "52",
+          "40",
+          "26",
+          "90",
+          "41",
+          "56",
           "48",
-          "98",
-          "14"
+          "03",
+          "83",
+          "55"
         ],
         "topq": [
-          "91",
+          "94",
+          "85",
+          "52"
+        ],
+        "pales": [
+          "85-94",
+          "52-94",
+          "40-94"
+        ],
+        "fingerprint": "1db5a8c1758eb3c5",
+        "ok_alert": false,
+        "best_signal": 0.010633437987211175,
+        "best_a11": 2,
+        "debug": {
+          "best_signal_hist": 0.010633437987211175,
+          "best_a11_hist": 2,
+          "has_intraday_sources": 0,
+          "intraday_events": 0,
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 933
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-07T19:20:59.223460-04:00",
+      "event_key": "2026-12-07|La Primera|Quiniela La Primera Noche",
+      "target": {
+        "time_rd": "2026-12-07 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-07 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "48",
+          "61",
+          "28",
+          "71",
+          "41",
+          "90",
+          "06",
+          "98",
+          "80",
+          "11",
+          "38",
+          "07"
+        ],
+        "topq": [
+          "48",
           "61",
           "28"
         ],
         "pales": [
-          "61-91",
-          "28-91",
-          "26-91"
+          "48-61",
+          "28-48",
+          "48-71"
         ],
-        "fingerprint": "5388f831f21eb1b7",
-        "ok_alert": false,
-        "best_signal": 0.009260937428208155,
-        "best_a11": 2,
+        "fingerprint": "280dbb78f95bb61f",
+        "ok_alert": true,
+        "best_signal": 0.016563348807794864,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.009260937428208155,
-          "best_a11_hist": 2,
+          "best_signal_hist": 0.016563348807794864,
+          "best_a11_hist": 3,
           "has_intraday_sources": 0,
           "intraday_events": 0,
-          "today_observed_nums": 19,
-          "source_pairs_today": 7,
-          "source_rows_hist_used": 704
+          "today_observed_nums": 22,
+          "source_pairs_today": 8,
+          "source_rows_hist_used": 933
         }
       }
     }
