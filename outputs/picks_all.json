@@ -1,106 +1,55 @@
 {
-  "generated_at": "2026-12-10T16:15:26.331954-04:00",
-  "event_key": "2026-12-10|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-10T18:20:48.201659-04:00",
+  "event_key": "2026-12-10|La Suerte|Quiniela La Suerte 6PM",
   "items": [
     {
-      "generated_at": "2026-12-10T16:15:05.512437-04:00",
-      "event_key": "2026-12-10|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-10T18:20:47.397568-04:00",
+      "event_key": "2026-12-10|La Suerte|Quiniela La Suerte 6PM",
       "target": {
-        "time_rd": "2026-12-10 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2026-12-10 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche"
       },
       "best_play": {
-        "time_rd": "2026-12-10 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2026-12-10 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche",
         "top12": [
-          "90",
-          "17",
           "53",
-          "16",
-          "03",
-          "06",
-          "26",
-          "66",
-          "33",
-          "07",
           "00",
-          "36"
-        ],
-        "topq": [
-          "90",
-          "17",
-          "53"
-        ],
-        "pales": [
-          "17-90",
-          "53-90",
-          "16-90"
-        ],
-        "fingerprint": "f7c5b403047ffa4e",
-        "ok_alert": false,
-        "best_signal": 0.0029569958525074653,
-        "best_a11": 0,
-        "debug": {
-          "best_signal_hist": 0.0029569958525074653,
-          "best_a11_hist": 0,
-          "has_intraday_sources": 0,
-          "intraday_events": 0,
-          "today_observed_nums": 14,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 391
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-10T16:15:25.501962-04:00",
-      "event_key": "2026-12-10|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2026-12-10 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM"
-      },
-      "best_play": {
-        "time_rd": "2026-12-10 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM",
-        "top12": [
-          "53",
-          "16",
-          "58",
-          "90",
-          "24",
-          "17",
+          "28",
           "82",
-          "92",
-          "35",
-          "66",
-          "73",
-          "21"
+          "58",
+          "24",
+          "03",
+          "17",
+          "06",
+          "90",
+          "09",
+          "98"
         ],
         "topq": [
           "53",
-          "16",
-          "58"
+          "00",
+          "28"
         ],
         "pales": [
-          "16-53",
-          "53-58",
-          "53-90"
+          "00-53",
+          "28-53",
+          "53-82"
         ],
-        "fingerprint": "de93021845eb1276",
+        "fingerprint": "d726d6259b312dd2",
         "ok_alert": false,
-        "best_signal": 0.007386756594772361,
-        "best_a11": 1,
+        "best_signal": 0.0076115927114803195,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.007386756594772361,
-          "best_a11_hist": 1,
+          "best_signal_hist": 0.0076115927114803195,
+          "best_a11_hist": 3,
           "has_intraday_sources": 0,
           "intraday_events": 0,
-          "today_observed_nums": 14,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 391
+          "today_observed_nums": 19,
+          "source_pairs_today": 7,
+          "source_rows_hist_used": 759
         }
       }
     }
