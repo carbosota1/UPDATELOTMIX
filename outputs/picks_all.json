@@ -1,106 +1,55 @@
 {
-  "generated_at": "2026-12-20T16:15:43.968411-04:00",
-  "event_key": "2026-12-20|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-20T18:21:21.985272-04:00",
+  "event_key": "2026-12-20|La Nacional|Loteria Nacional- Noche",
   "items": [
     {
-      "generated_at": "2026-12-20T16:15:21.970198-04:00",
-      "event_key": "2026-12-20|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-20T18:21:21.025072-04:00",
+      "event_key": "2026-12-20|La Nacional|Loteria Nacional- Noche",
       "target": {
-        "time_rd": "2026-12-20 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2026-12-20 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche"
       },
       "best_play": {
-        "time_rd": "2026-12-20 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2026-12-20 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche",
         "top12": [
-          "16",
-          "88",
-          "36",
-          "03",
-          "26",
+          "97",
+          "83",
           "00",
-          "66",
-          "33",
-          "07",
-          "27",
-          "54",
-          "87"
-        ],
-        "topq": [
-          "16",
-          "88",
-          "36"
-        ],
-        "pales": [
-          "16-88",
-          "16-36",
-          "03-16"
-        ],
-        "fingerprint": "10d3649ceaf2fcab",
-        "ok_alert": false,
-        "best_signal": 0.0019045150659365146,
-        "best_a11": 8,
-        "debug": {
-          "best_signal_hist": 0.0019045150659365146,
-          "best_a11_hist": 8,
-          "has_intraday_sources": 0,
-          "intraday_events": 0,
-          "today_observed_nums": 13,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 2815
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-20T16:15:43.078017-04:00",
-      "event_key": "2026-12-20|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2026-12-20 18:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-20 18:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "64",
-          "88",
+          "36",
           "80",
-          "84",
+          "88",
+          "62",
+          "52",
           "11",
-          "38",
-          "61",
-          "90",
-          "07",
-          "87",
-          "37",
-          "63"
+          "64",
+          "31",
+          "14"
         ],
         "topq": [
-          "64",
-          "88",
-          "80"
+          "97",
+          "83",
+          "00"
         ],
         "pales": [
-          "64-88",
-          "64-80",
-          "64-84"
+          "83-97",
+          "00-97",
+          "36-97"
         ],
-        "fingerprint": "1891b403ed7f2db1",
+        "fingerprint": "6d5447300e44ec69",
         "ok_alert": false,
-        "best_signal": 0.001316712400990031,
-        "best_a11": 11,
+        "best_signal": 0.008862353013438485,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.001316712400990031,
-          "best_a11_hist": 11,
+          "best_signal_hist": 0.008862353013438485,
+          "best_a11_hist": 3,
           "has_intraday_sources": 0,
           "intraday_events": 0,
-          "today_observed_nums": 13,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 2815
+          "today_observed_nums": 18,
+          "source_pairs_today": 7,
+          "source_rows_hist_used": 700
         }
       }
     }
