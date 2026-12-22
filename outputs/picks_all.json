@@ -1,106 +1,55 @@
 {
-  "generated_at": "2026-12-22T16:16:40.489256-04:00",
-  "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-22T18:20:44.062318-04:00",
+  "event_key": "2026-12-22|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2026-12-22T16:16:13.609428-04:00",
-      "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-22T18:20:42.651604-04:00",
+      "event_key": "2026-12-22|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2026-12-22 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche"
       },
       "best_play": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2026-12-22 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche",
         "top12": [
-          "56",
-          "42",
+          "37",
+          "04",
+          "10",
+          "72",
+          "32",
+          "91",
+          "52",
+          "09",
           "48",
-          "03",
-          "26",
-          "66",
-          "00",
-          "07",
-          "33",
-          "27",
-          "54",
-          "71"
-        ],
-        "topq": [
-          "56",
           "42",
-          "48"
-        ],
-        "pales": [
-          "42-56",
-          "48-56",
-          "03-56"
-        ],
-        "fingerprint": "12d1805b3a221b25",
-        "ok_alert": false,
-        "best_signal": 0.002694312827681742,
-        "best_a11": 7,
-        "debug": {
-          "best_signal_hist": 0.002694312827681742,
-          "best_a11_hist": 7,
-          "has_intraday_sources": 0,
-          "intraday_events": 0,
-          "today_observed_nums": 13,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 2806
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-22T16:16:39.093693-04:00",
-      "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM"
-      },
-      "best_play": {
-        "time_rd": "2026-12-22 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM",
-        "top12": [
-          "09",
-          "52",
-          "81",
-          "53",
-          "35",
-          "92",
-          "66",
-          "73",
-          "21",
-          "51",
-          "30",
-          "00"
+          "99",
+          "31"
         ],
         "topq": [
-          "09",
-          "52",
-          "81"
+          "37",
+          "04",
+          "10"
         ],
         "pales": [
-          "09-52",
-          "09-81",
-          "09-53"
+          "04-37",
+          "10-37",
+          "37-72"
         ],
-        "fingerprint": "fd8fff609210ba0c",
+        "fingerprint": "fbdee90f69e14ffa",
         "ok_alert": false,
-        "best_signal": 0.0013040861821444227,
-        "best_a11": 10,
+        "best_signal": 0.008764888314784232,
+        "best_a11": 3,
         "debug": {
-          "best_signal_hist": 0.0013040861821444227,
-          "best_a11_hist": 10,
+          "best_signal_hist": 0.008764888314784232,
+          "best_a11_hist": 3,
           "has_intraday_sources": 0,
           "intraday_events": 0,
           "today_observed_nums": 13,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 2806
+          "source_pairs_today": 7,
+          "source_rows_hist_used": 493
         }
       }
     }
