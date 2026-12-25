@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-24T19:20:47.281295-04:00",
-  "event_key": "2026-12-24|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-25T10:35:09.172698-04:00",
+  "event_key": "2026-12-25|Anguilla|Anguila 10AM",
   "target": {
-    "time_rd": "2026-12-24 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche"
+    "time_rd": "2026-12-25 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera"
   },
   "best_play": {
-    "time_rd": "2026-12-24 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche",
+    "time_rd": "2026-12-25 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera",
     "top12": [
-      "82",
-      "29",
-      "61",
-      "69",
-      "22",
+      "23",
+      "80",
+      "56",
+      "24",
+      "83",
+      "64",
+      "19",
       "65",
-      "10",
-      "71",
-      "41",
-      "13",
-      "31",
-      "97"
+      "91",
+      "14",
+      "26",
+      "22"
     ],
     "topq": [
-      "82",
-      "29",
-      "61"
+      "23",
+      "80",
+      "56"
     ],
     "pales": [
-      "29-82",
-      "61-82",
-      "69-82"
+      "23-80",
+      "23-56",
+      "23-24"
     ],
-    "fingerprint": "458ffe4383cbf80d",
+    "fingerprint": "40dfd1887b169986",
     "ok_alert": false,
-    "best_signal": 0.013644367814436635,
-    "best_a11": 3,
+    "best_signal": 0.0005266818291228005,
+    "best_a11": 4,
     "debug": {
-      "best_signal_hist": 0.013644367814436635,
-      "best_a11_hist": 3,
+      "best_signal_hist": 0.0005266818291228005,
+      "best_a11_hist": 4,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 22,
-      "source_pairs_today": 8,
-      "source_rows_hist_used": 1013
+      "today_observed_nums": 2,
+      "source_pairs_today": 1,
+      "source_rows_hist_used": 72
     }
   }
 }
