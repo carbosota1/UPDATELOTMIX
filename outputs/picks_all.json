@@ -1,106 +1,55 @@
 {
-  "generated_at": "2027-01-01T16:15:39.788524-04:00",
-  "event_key": "2027-01-01|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2027-01-02T10:42:58.053979-04:00",
+  "event_key": "2027-01-02|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2027-01-01T16:15:12.649724-04:00",
-      "event_key": "2027-01-01|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2027-01-02T10:42:56.775241-04:00",
+      "event_key": "2027-01-02|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2027-01-01 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2027-01-02 12:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera"
       },
       "best_play": {
-        "time_rd": "2027-01-01 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2027-01-02 12:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera",
         "top12": [
-          "61",
-          "27",
-          "06",
-          "25",
-          "38",
-          "44",
-          "59",
-          "33",
-          "07",
+          "90",
+          "48",
+          "30",
           "54",
-          "03",
-          "66"
-        ],
-        "topq": [
-          "61",
-          "27",
+          "01",
+          "62",
+          "69",
+          "73",
+          "99",
+          "14",
+          "18",
           "06"
         ],
-        "pales": [
-          "27-61",
-          "06-61",
-          "25-61"
-        ],
-        "fingerprint": "1aad9e02376ef099",
-        "ok_alert": false,
-        "best_signal": 0.010426420514412116,
-        "best_a11": 4,
-        "debug": {
-          "best_signal_hist": 0.010426420514412116,
-          "best_a11_hist": 4,
-          "has_intraday_sources": 0,
-          "intraday_events": 0,
-          "today_observed_nums": 14,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 401
-        }
-      }
-    },
-    {
-      "generated_at": "2027-01-01T16:15:34.912346-04:00",
-      "event_key": "2027-01-01|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2027-01-01 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM"
-      },
-      "best_play": {
-        "time_rd": "2027-01-01 18:00",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte 6PM",
-        "top12": [
-          "44",
-          "31",
-          "59",
-          "54",
-          "06",
-          "25",
-          "61",
-          "53",
-          "35",
-          "92",
-          "66",
-          "73"
-        ],
         "topq": [
-          "44",
-          "31",
-          "59"
+          "90",
+          "48",
+          "30"
         ],
         "pales": [
-          "31-44",
-          "44-59",
-          "44-54"
+          "48-90",
+          "30-90",
+          "54-90"
         ],
-        "fingerprint": "72f6d2b8de4ea620",
-        "ok_alert": false,
-        "best_signal": 0.015763406765799886,
+        "fingerprint": "0271742e4f744b60",
+        "ok_alert": true,
+        "best_signal": 0.019614219539162044,
         "best_a11": 2,
         "debug": {
-          "best_signal_hist": 0.015763406765799886,
+          "best_signal_hist": 0.019614219539162044,
           "best_a11_hist": 2,
           "has_intraday_sources": 0,
           "intraday_events": 0,
-          "today_observed_nums": 14,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 401
+          "today_observed_nums": 0,
+          "source_pairs_today": 1,
+          "source_rows_hist_used": 537
         }
       }
     }
